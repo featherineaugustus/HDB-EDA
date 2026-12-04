@@ -1,3 +1,4 @@
 *.zip
-# *.csv
 *.docx
+__pycache__/
+.ipynb_checkpoints/
